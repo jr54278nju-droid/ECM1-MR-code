@@ -22,12 +22,6 @@ Metabolome-wide Mendelian randomization analyses.
 05_colocalization
 Bayesian colocalization analyses.
 
-06_mediation
-Two-step Mendelian randomization and mediation analyses.
-
-07_figures
-Scripts used to generate selected figures.
-
 Software:
 R 4.3.1
 TwoSampleMR 0.6.8
