@@ -5,7 +5,6 @@ library(forestplot) # version 3.1.1
 library(scales) # version 1.2.1
 library(tidyverse) # version 1.3.1
 library(data.table)
-Sys.setenv(OPENGWAS_JWT='eyJhbGciOiJSUzI1NiIsImtpZCI6ImFwaS1qd3QiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhcGkub3Blbmd3YXMuaW8iLCJhdWQiOiJhcGkub3Blbmd3YXMuaW8iLCJzdWIiOiI1MDIwMjMzMDAwMzFAc21haWwubmp1LmVkdS5jbiIsImlhdCI6MTc1NzczODUzMCwiZXhwIjoxNzU4OTQ4MTMwfQ.XKCXcCvGMQw4BrSqebYLHVkxY-1JSUxS2SuP5UyYQzbQ3e3wqoYCYFFjRzWO24F2168LWuLXYI_0_0XVQ5eq1BncpxhmTdZKmBrzHfY131uiV1IaZ8b4KtIqZ4CONb2uO6k1_8Ay_zcKIirn9gpFDxf6y7lZPQmhAviNC6UOloihi-yK6E2vc2YmavTXgXm2wV4EiGvMDPyZpQZJNfNrhTdOQyegtOKdKj9FgYlV_ewhvYoio6dhvMugC-6HzqBbFLYh77SOOF6c6IzpVWAJDt3bEkgkLyDrPG6dJK3Jo-XSkqsxwcTEmwPeta1EcekCDyrZL2VXh78tiXCsMjX6WA')
 options(ieugwasr_api = 'gwas-api.mrcieu.ac.uk/')
 
 ## library(mr.raps) # version 0.2
