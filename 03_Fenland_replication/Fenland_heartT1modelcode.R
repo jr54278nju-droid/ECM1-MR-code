@@ -10,7 +10,6 @@ library(forestplot) # version 3.1.1
 library(scales) # version 1.2.1
 library(tidyverse) # version 1.3.1
 library(data.table)
-Sys.setenv(OPENGWAS_JWT='eyJhbGciOiJSUzI1NiIsImtpZCI6ImFwaS1qd3QiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhcGkub3Blbmd3YXMuaW8iLCJhdWQiOiJhcGkub3Blbmd3YXMuaW8iLCJzdWIiOiI1MDIwMjMzMDAwMzFAc21haWwubmp1LmVkdS5jbiIsImlhdCI6MTcyMDUxMTcxNywiZXhwIjoxNzIxNzIxMzE3fQ.PG31nrmw8lHnB1bgLsAwr671shbI2hZUHevaWK6_846Ba1YXiU8RfpFveF_dOnDfjHElOWQv-87ImehE5P0fIa_wh8Si0lxVmZQmBYfJcFymZ65G38JfdBETimiAS7sL3OcjPwN4uPrgVXp20J69G3_L5-1UqepM1QbF6xPLiirPMvgAcV53guLvjRT1WN8lmnAy5UFKB2ciqS1p_z9yPz4gZfRgDTDK5vo_RlAb6LiO_wePwqPUnUnsxaH4AZXytvutnAHvXE9PttIL8dc7SwSOs9vnigXFOaORm--uvQCLVBhZkpvKnFZyig30TGORvvwCX4Pz-KDVgn9valWgow')
 options(ieugwasr_api = 'gwas-api.mrcieu.ac.uk/')
 ##读取外部暴露gwas数据
 EBI3 <-read.table('../EBI3_IL27B_10851_77.txt.gz',header = T)
